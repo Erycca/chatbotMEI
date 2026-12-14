@@ -40,7 +40,7 @@ FONTES = (
           "Orientação geral"),
 )
 
-# As respostas iniciais são revisadas e funcionam antes da primeira importação.
+
 RESPOSTAS = (
     ((IR, MEI), r"\bmei\b.*\b(irpf|imposto de renda)\b|\b(irpf|imposto de renda)\b.*\bmei\b",
      "A DASN-SIMEI informa o faturamento da empresa. O titular do MEI também deve verificar "

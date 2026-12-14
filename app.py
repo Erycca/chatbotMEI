@@ -163,7 +163,7 @@ def responder(pergunta, referencias_faq=()):
         t for t in st.session_state.trechos
         if t.fonte.url != MANUAL or compativel
     ]
-    # Em consultas datadas, dispense guias gerais do MEI sem edição correspondente.
+    
     if anos:
         acervo = [t for t in acervo if MEI not in t.fonte.temas]
     guia = resposta_revisada(pergunta, tema)
